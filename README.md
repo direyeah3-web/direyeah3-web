@@ -1,5 +1,5 @@
 # ⚡ Abdirahman Mahdi
-### Builder from Jigjiga, Ethiopia 🇪🇹
+### Builder
 Bots • Panels • Cloudflare Workers • Supabase • Telegram
 ## 🚀 Projects
 - **abdi-web** — modern panel + Telegram bot, Supabase backend
