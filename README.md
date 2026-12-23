@@ -43,9 +43,8 @@
 
 ![Streak](https://streak-stats.demolab.com?user=direyeah3-web&theme=tokyonight&hide_border=true&background=0d1117&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37)
 
-![Activity](https://github-readme-activity-graph.vercel.app/graph?username=direyeah3-web&theme=tokyo-night&hide_border=true&bg_color=0d1117&color=D4AF37&line=D4AF37&point=ffffff&area=true&custom_title=Contribution%20Activity)
+![Contributions](https://ghchart.rshah.org/D4AF37/direyeah3-web)
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=direyeah3-web&theme=onedark&no-frame=true&no-bg=true&margin-w=6&column=7)
 
 </div>
 
