@@ -43,7 +43,11 @@
 
 ![Streak](https://streak-stats.demolab.com?user=direyeah3-web&theme=tokyonight&hide_border=true&background=0d1117&ring=D4AF37&fire=D4AF37&currStreakLabel=D4AF37)
 
-![Contributions](https://ghchart.rshah.org/D4AF37/direyeah3-web)
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/direyeah3-web/direyeah3-web/output/github-contribution-grid-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/direyeah3-web/direyeah3-web/output/github-contribution-grid-snake.svg">
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/direyeah3-web/direyeah3-web/output/github-contribution-grid-snake-dark.svg">
+</picture>
 
 
 </div>
